@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PWA Inbox Notification Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#111827" />
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 20px; }
+    button { padding: 12px 16px; margin: 8px 0; font-size: 16px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .log { margin-top: 12px; font-size: 14px; color: #555 }
+  </style>
+</head>
+<body>
+  <h1>PWA Inbox Notification Demo</h1>
+  <p>This simulates “coalesced” notifications using a shared <code>tag</code>.</p>
+
+  <div class="row">
+    <button id="ask">1) Enable notifications</button>
+    <button id="install" hidden>Install PWA</button>
+  </div>
+
+  <div class="row">
+    <button id="one">Simulate 1 item</button>
+    <button id="five">Simulate 5 items</button>
+    <button id="clear">Clear summary notif</button>
+  </div>
+
+  <p class="log" id="log"></p>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
